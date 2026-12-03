@@ -11,8 +11,7 @@ _styles: |
   #markdown-content mjx-container[display="true"] { overflow-x: auto; padding: .25em 0; }
 ---
 
-![Qwen3-1.7B 在 Countdown 上的评估准确率。左图为离线训练，右图为在线训练，对比 +1/0、+1/−1 和组内中心化三种奖励形式。]({{ '/assets/img/score-centering/offline-online.png' | relative_url }})
-{:.img-fluid}
+![Qwen3-1.7B 在 Countdown 上的评估准确率。左图为离线训练，右图为在线训练，对比 +1/0、+1/−1 和组内中心化三种奖励形式。]({{ '/assets/img/score-centering/offline-online.png' | relative_url }}){:.img-fluid}
 
 离线时只有非负的 +1/0 奖励是稳定的，在线时相反，通俗来说就是**为什么固定一批别人写的正确答案，模型可以学得很稳；换成模型一边生成答案、一边用这些答案训练自己，sampler 和 trainer 之间的一点差异就可能被放大？**
 
